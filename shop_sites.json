@@ -1,0 +1,73 @@
+{
+  "sites": {
+    "Amazon": {
+      "search": "https://www.amazon.co.jp/s?k={q}",
+      "page2": "https://www.amazon.co.jp/s?k={q}&page=2"
+    },
+    "Rakuten": {
+      "search": "https://search.rakuten.co.jp/search/mall/{q}/",
+      "page2": "https://search.rakuten.co.jp/search/mall/{q}/?p=2"
+    },
+    "Yahoo": {
+      "search": "https://shopping.yahoo.co.jp/search?p={q}",
+      "page2": "https://shopping.yahoo.co.jp/search?p={q}&b=31"
+    },
+    "Mercari": {
+      "search": "https://jp.mercari.com/search?keyword={q}&status=on_sale",
+      "page2": "https://jp.mercari.com/search?keyword={q}&status=on_sale&page_token=v1%3A1"
+    },
+    "Rakuma": {
+      "search": "https://fril.jp/s?query={q}&transaction=selling",
+      "page2": "https://fril.jp/s?query={q}&transaction=selling&page=2"
+    },
+    "YahooAuction": {
+      "search": "https://auctions.yahoo.co.jp/search/search?p={q}",
+      "page2": "https://auctions.yahoo.co.jp/search/search?p={q}&b=51&n=50"
+    },
+    "Yodobashi": {
+      "search": "https://www.yodobashi.com/?word={q}",
+      "page2": "https://www.yodobashi.com/p2/?word={q}"
+    },
+    "Bic": {
+      "search": "https://www.biccamera.com/bc/category/?q={q}",
+      "page2": null
+    },
+    "Kakaku": {
+      "search": "https://search.kakaku.com/{q}/",
+      "page2": "https://search.kakaku.com/{q}/?page=2",
+      "encoding": "Shift_JIS"
+    },
+    "Test": {
+      "search": "http://10.0.2.2:8765/shop.html?q={q}",
+      "page2": "http://10.0.2.2:8765/shop2.html?q={q}"
+    },
+    "TestRef": {
+      "search": "http://10.0.2.2:8765/shop_ref.html?q={q}",
+      "page2": null
+    }
+  },
+  "blocked": [
+    "遮断",
+    "Access Denied",
+    "Robot",
+    "captcha",
+    "ロボット"
+  ],
+  "synonyms": {
+    "pc4": "ddr4",
+    "pc5": "ddr5",
+    "pc3": "ddr3",
+    "ギガバイト": "gb",
+    "ギガ": "gb",
+    "テラバイト": "tb",
+    "テラ": "tb",
+    "スイッチ": "switch",
+    "任天堂": "nintendo",
+    "ニンテンドー": "nintendo",
+    "アイフォン": "iphone",
+    "アイパッド": "ipad",
+    "ソニー": "sony",
+    "アップル": "apple"
+  },
+  "version": 1
+}
